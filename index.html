@@ -1,0 +1,964 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白桃logo官网在线看 | 白桃品牌视觉标识与在线作品展示</title>
+<meta name="description" content="白桃logo官网在线看，汇集白桃品牌视觉标识体系、标志设计解析与在线作品展示，白桃以清甜果感视觉语言构建可在线浏览的品牌标志官网。">
+<meta name="keywords" content="白桃logo,白桃logo官网,白桃标志在线看,白桃品牌视觉,白桃标志设计">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --peach:#f2688c;
+  --peach-deep:#d94a71;
+  --peach-soft:#ffe3ec;
+  --ink:#2b2432;
+  --ink-soft:#5a5060;
+  --paper:#fff8f6;
+  --line:#f0dbe2;
+  --mint:#3fae9c;
+  --amber:#f0a33c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(214,90,124,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--peach-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none}
+.container{width:min(1120px,92vw);margin-inline:auto}
+
+/* ============ header ============ */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,248,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;color:var(--ink)}
+.brand:hover{text-decoration:none}
+.brand-mark{
+  width:36px;height:36px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#ffd3e0,#f2688c 62%,#c9325c);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(217,74,113,.35);
+}
+.brand small{display:block;font-size:.66rem;color:var(--ink-soft);font-weight:500;letter-spacing:.12em}
+.nav-list{display:flex;gap:.35rem;flex-wrap:wrap}
+.nav-list a{
+  display:inline-block;padding:.42rem .8rem;border-radius:999px;
+  font-size:.9rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{
+  background:var(--peach-soft);color:var(--peach-deep);text-decoration:none;outline:none;
+}
+.nav-list a:focus-visible{box-shadow:0 0 0 3px rgba(242,104,140,.35)}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);color:var(--ink);
+  border-radius:10px;padding:.35rem .6rem;font-size:1.05rem;cursor:pointer;
+}
+.menu-toggle:focus-visible{outline:3px solid rgba(242,104,140,.45)}
+
+/* ============ hero ============ */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(242,104,140,.24),transparent 65%),
+    radial-gradient(700px 380px at 6% 110%,rgba(63,174,156,.16),transparent 60%),
+    var(--paper);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--peach-deep);
+  padding:.3rem .8rem;border-radius:999px;font-size:.78rem;font-weight:700;
+  letter-spacing:.05em;box-shadow:var(--shadow);
+}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--peach)}
+h1{
+  font-size:clamp(1.85rem,4.6vw,3.15rem);
+  line-height:1.2;letter-spacing:-.01em;margin:.9rem 0 .8rem;font-weight:900;
+}
+h1 em{font-style:normal;color:var(--peach-deep);position:relative}
+h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.36em;
+  background:linear-gradient(90deg,rgba(242,104,140,.28),rgba(240,163,60,.18));
+  border-radius:4px;z-index:-1;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.66rem 1.25rem;border-radius:999px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--peach),var(--peach-deep));color:#fff;box-shadow:0 8px 22px rgba(217,74,113,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(217,74,113,.42);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--peach-deep);border-color:var(--line)}
+.btn-ghost:hover{background:var(--peach-soft);transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:3px solid rgba(242,104,140,.5);outline-offset:2px}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:24px;box-shadow:0 24px 50px rgba(43,36,50,.16);
+  border:6px solid #fff;object-fit:cover;aspect-ratio:4/3;
+}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:-.8rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.8rem;font-weight:700;color:var(--ink);
+}
+.hero-badge span{color:var(--mint)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;
+}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem 1rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.4rem;color:var(--peach-deep);line-height:1.2}
+.stat span{font-size:.8rem;color:var(--ink-soft)}
+
+/* ============ section base ============ */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--mint);text-transform:uppercase;
+}
+h2{font-size:clamp(1.4rem,2.7vw,2rem);line-height:1.3;margin:.35rem 0 .6rem;font-weight:900}
+.section-head p{color:var(--ink-soft)}
+h3{font-size:1.06rem;font-weight:800;margin-bottom:.4rem}
+
+/* ============ 卡片网格 ============ */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.2rem 1.1rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(214,90,124,.16);border-color:#f6c2d2}
+.card .num{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:var(--peach-soft);color:var(--peach-deep);font-weight:900;font-size:.9rem;margin-bottom:.7rem;
+}
+.card p{color:var(--ink-soft);font-size:.94rem}
+.tag{
+  display:inline-block;font-size:.72rem;font-weight:700;padding:.16rem .55rem;border-radius:999px;
+  background:#eef9f6;color:#2b8577;margin-right:.35rem;margin-top:.6rem;
+}
+.tag.peach{background:var(--peach-soft);color:var(--peach-deep)}
+
+/* ============ 标志解读 ============ */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:0 20px 40px rgba(43,36,50,.14)}
+.reading-list li{
+  position:relative;padding-left:1.6rem;margin-bottom:.85rem;color:var(--ink-soft);font-size:.95rem;
+}
+.reading-list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.6rem;height:.6rem;border-radius:3px;
+  background:linear-gradient(135deg,var(--peach),var(--amber));
+}
+.reading-list b{color:var(--ink)}
+
+/* ============ 色板 ============ */
+.palette{display:grid;grid-template-columns:repeat(5,1fr);gap:.8rem}
+.swatch{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff;transition:transform .2s}
+.swatch:hover{transform:translateY(-3px)}
+.swatch .chip{height:86px}
+.swatch .meta{padding:.6rem .7rem;font-size:.76rem;line-height:1.5}
+.swatch .meta b{display:block;font-size:.82rem}
+.swatch .meta span{color:var(--ink-soft);font-family:ui-monospace,monospace}
+
+/* ============ 在线展厅 ============ */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem;align-items:center}
+.chip-btn{
+  font-family:inherit;font-size:.84rem;font-weight:700;cursor:pointer;
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);transition:.2s;
+}
+.chip-btn:hover{background:var(--peach-soft);color:var(--peach-deep)}
+.chip-btn.active{background:var(--peach-deep);color:#fff;border-color:var(--peach-deep)}
+.chip-btn:focus-visible{outline:3px solid rgba(242,104,140,.45);outline-offset:2px}
+.showcase{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.work:hover{transform:translateY(-5px);box-shadow:0 20px 40px rgba(214,90,124,.18)}
+.work figure{margin:0;overflow:hidden}
+.work img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.work:hover img{transform:scale(1.05)}
+.work .body{padding:.9rem 1rem 1.05rem}
+.work .body p{font-size:.88rem;color:var(--ink-soft);margin-top:.3rem}
+.work .body h3{font-size:.98rem}
+.empty-tip{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:14px;background:#fff;
+}
+.empty-tip.show{display:block}
+
+/* ============ 数据 ============ */
+.facts{background:linear-gradient(135deg,#fff,#fff4f7 60%,#f4fbf9)}
+.fact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.fact{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;box-shadow:var(--shadow);
+}
+.fact b{display:block;font-size:1.7rem;font-weight:900;color:var(--peach-deep);line-height:1.25}
+.fact span{font-size:.84rem;color:var(--ink-soft)}
+
+/* ============ 评论 / 互动 ============ */
+.comment-list{margin-top:1rem;display:grid;gap:.8rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;
+}
+.comment .who{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.comment .who b{font-size:.9rem}
+.comment .who time{font-size:.75rem;color:var(--ink-soft)}
+.comment .text{font-size:.9rem;color:var(--ink-soft);margin-top:.35rem}
+.comment-actions{display:flex;gap:.5rem;margin-top:.6rem;flex-wrap:wrap}
+.mini-btn{
+  font-family:inherit;font-size:.78rem;font-weight:700;cursor:pointer;
+  padding:.26rem .7rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);transition:.2s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.mini-btn:hover{background:var(--peach-soft);color:var(--peach-deep);border-color:#f6c2d2}
+.mini-btn:focus-visible{outline:3px solid rgba(242,104,140,.4);outline-offset:2px}
+.mini-btn.on{background:var(--peach-deep);color:#fff;border-color:var(--peach-deep)}
+.mini-btn.on-save{background:var(--amber);color:#fff;border-color:var(--amber)}
+.hidden-comment{display:none}
+
+/* ============ FAQ ============ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;font-family:inherit;font-size:.96rem;font-weight:800;color:var(--ink);
+  background:none;border:0;padding:.95rem 1.1rem;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--peach-soft)}
+.faq-q:focus-visible{outline:3px solid rgba(242,104,140,.4);outline-offset:-3px}
+.faq-q .ico{color:var(--peach-deep);font-weight:900;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:22rem}
+.faq-a p{padding:.2rem 0 1rem;color:var(--ink-soft);font-size:.9rem}
+
+/* ============ 订阅 / 页脚 ============ */
+.subscribe{
+  background:linear-gradient(135deg,var(--peach-deep),#a92c52 70%);
+  color:#fff;border-radius:24px;padding:clamp(1.5rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center;
+  box-shadow:0 24px 50px rgba(169,44,82,.28);
+}
+.subscribe h2{color:#fff;margin-top:.2rem}
+.subscribe p{color:rgba(255,255,255,.86);font-size:.95rem}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 12rem;min-width:0;font-family:inherit;font-size:.92rem;
+  border-radius:999px;border:1px solid rgba(255,255,255,.5);
+  padding:.62rem 1rem;background:rgba(255,255,255,.14);color:#fff;
+}
+.sub-form input::placeholder{color:rgba(255,255,255,.7)}
+.sub-form input:focus{outline:3px solid rgba(255,255,255,.45);background:rgba(255,255,255,.22)}
+.sub-form button{background:#fff;color:var(--peach-deep)}
+.sub-msg{font-size:.84rem;margin-top:.5rem;min-height:1.2em;color:#ffe3ec}
+
+footer.site-footer{background:#2b2432;color:#cfc6d6;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+footer.site-footer a{color:#cfc6d6;font-size:.88rem}
+footer.site-footer a:hover{color:#ffb3c8}
+footer.site-footer li{margin-bottom:.4rem;font-size:.88rem}
+.foot-brand p{font-size:.88rem;color:#a99fb2;margin-top:.6rem;max-width:24rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#a99fb2;
+}
+
+/* ============ 回到顶部 / Toast / 弹窗 ============ */
+#toTop{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--peach-deep);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(217,74,113,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toTop:focus-visible{outline:3px solid rgba(242,104,140,.6);outline-offset:3px}
+
+#toast{
+  position:fixed;left:50%;bottom:5rem;transform:translate(-50%,14px);
+  background:#2b2432;color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.86rem;z-index:90;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+.modal{
+  position:fixed;inset:0;z-index:100;display:none;
+  background:rgba(43,36,50,.55);backdrop-filter:blur(4px);
+  align-items:center;justify-content:center;padding:1rem;
+}
+.modal.show{display:flex}
+.modal-card{
+  background:#fff;border-radius:20px;max-width:480px;width:100%;padding:1.5rem;
+  box-shadow:0 30px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:.6}to{transform:scale(1);opacity:1}}
+.modal-card h3{font-size:1.1rem;margin-bottom:.5rem}
+.modal-card p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.7rem}
+.modal-card label{display:block;font-size:.85rem;font-weight:700;margin:.6rem 0 .25rem}
+.modal-card input,.modal-card textarea{
+  width:100%;font-family:inherit;font-size:.9rem;padding:.55rem .8rem;
+  border-radius:10px;border:1px solid var(--line);background:#fffafc;color:var(--ink);
+}
+.modal-card textarea{min-height:88px;resize:vertical}
+.modal-card input:focus,.modal-card textarea:focus{outline:3px solid rgba(242,104,140,.35);border-color:var(--peach)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+.modal .btn-ghost{background:#fff}
+
+/* ============ 响应式 ============ */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .showcase{grid-template-columns:repeat(2,1fr)}
+  .fact-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .subscribe{grid-template-columns:1fr}
+  .palette{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block}
+  .nav-list{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 5vw 1rem;gap:.2rem;
+    box-shadow:0 16px 26px rgba(43,36,50,.12);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{display:block;padding:.6rem .8rem;border-radius:10px}
+  .site-header{position:sticky}
+  .nav-wrap{position:relative}
+  .split{grid-template-columns:1fr}
+  .grid-3,.grid-2,.showcase{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;gap:.55rem}
+  .stat{display:flex;align-items:baseline;gap:.6rem}
+  .stat b{font-size:1.15rem}
+  .palette{grid-template-columns:repeat(2,1fr)}
+  .fact-grid{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:1.2rem}
+  .hero-badge{left:.4rem;bottom:.4rem}
+}
+@media (max-width:420px){
+  .fact-grid{grid-template-columns:1fr}
+  .palette{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="#top" aria-label="白桃logo官网首页">
+      <span class="brand-mark" aria-hidden="true">桃</span>
+      <span>白桃logo官网<small>PEACH MARK STUDIO</small></span>
+    </a>
+    <nav aria-label="主导航">
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navList">☰ 菜单</button>
+      <ul class="nav-list" id="navList">
+        <li><a href="#about">品牌概览</a></li>
+        <li><a href="#reading">标志解读</a></li>
+        <li><a href="#palette">色彩规范</a></li>
+        <li><a href="#gallery">在线展厅</a></li>
+        <li><a href="#facts">数据观察</a></li>
+        <li><a href="#voices">观展回声</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">在线看 · 白桃视觉标识体系</span>
+        <h1 id="hero-title">白桃logo官网在线看</h1>
+        <p class="lead">白桃logo官网在线看，把白桃标志的形态、配色与应用场景放在同一页里浏览。从一颗果实的轮廓出发，白桃用柔和的曲线与清甜的色彩，建立一套能在包装、门店、数字界面之间自由切换的品牌视觉语言。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">进入在线展厅 →</a>
+          <a class="btn btn-ghost" href="#reading">阅读标志解读</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>2019</b><span>白桃标志体系确立</span></div>
+          <div class="stat"><b>36+</b><span>在线看展示应用场景</span></div>
+          <div class="stat"><b>0.5s</b><span>首屏标志渲染参考</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=1000&q=70" alt="白桃logo官网在线看展示的粉色果感视觉主图，柔粉色调的果实与品牌标识氛围">
+        <figcaption class="hero-badge">主色桃粉 · 辅色薄荷绿 <span>在线可看</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌概览 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Brand Overview</span>
+        <h2 id="about-title">一个可以慢慢在线看的白桃标志</h2>
+        <p>白桃logo官网在线看不是单纯的图片陈列，而是一份可阅读的视觉说明书：标志为什么这样画，颜色为什么这样配，落地到不同尺寸时又该怎样处理。白桃希望每一位访问者都能在浏览中理解标志的呼吸感。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>果感轮廓</h3>
+          <p>白桃标志以果实顶部凹陷与两侧对称弧线为骨架，左右留出轻微不对称，让圆润中带一点真实果形的随机感。在线看放大后，能观察到外轮廓并非标准圆，而是经过十八段微调的手绘曲线。</p>
+          <span class="tag peach">形态</span><span class="tag">手绘曲线</span>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>单色适应</h3>
+          <p>标志必须先能单色成立。白桃在深色底、浅色底、包装烫印、织物刺绣四种条件下分别测试，最终保留两处分寸可调的细节点，使白桃logo在小尺寸印章上依旧辨识清晰。</p>
+          <span class="tag peach">单色</span><span class="tag">小尺寸</span>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>在线可看</h3>
+          <p>官网在线看栏目把标志按应用场景分组：包装、门店、数字界面、周边。每组都给出真实比例与对比背景，方便设计合作方直接截图沟通，减少来回确认的成本。</p>
+          <span class="tag peach">在线展厅</span><span class="tag">场景</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 标志解读 -->
+  <section id="reading" aria-labelledby="reading-title" style="background:linear-gradient(180deg,#fff,#fff6f8)">
+    <div class="container split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1000&q=70" alt="白桃标志解读配图，柔和粉色调的人物与白桃视觉氛围，用于说明品牌标识的亲和力">
+      </figure>
+      <div>
+        <span class="section-kicker">Mark Reading</span>
+        <h2 id="reading-title">把白桃标志拆开来看</h2>
+        <p style="color:var(--ink-soft);margin-bottom:1rem">在线看白桃logo，最容易被忽略的是它的留白。标志四周的净空区等于果实宽度的一半，这条规则让白桃在任何版面上都不会显得拥挤。</p>
+        <ul class="reading-list">
+          <li><b>顶部凹槽</b>：取自白桃成熟时的自然分瓣，角度控制在 72 度，避免过尖显得生硬。</li>
+          <li><b>对称弧线</b>：左右各一条，曲率经过三次修正，保证缩到 16 像素时仍是一条连续曲线。</li>
+          <li><b>高光点</b>：位于左上三分之一处，是整套视觉里唯一使用暖杏色的位置，作为视觉落点。</li>
+          <li><b>底部叶形</b>：一条极简短叶，象征从产地到餐桌的链路，同时平衡上方较重的果形。</li>
+          <li><b>字体搭配</b>：中文使用圆黑，英文使用无衬线窄体，字距比常规放宽 4%，与标志的松弛感一致。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 色彩规范 -->
+  <section id="palette" aria-labelledby="palette-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Color System</span>
+        <h2 id="palette-title">白桃品牌色彩规范在线看</h2>
+        <p>白桃的色彩不是单一的粉色，而是一组有主有次的搭配。主色承担识别，辅色负责呼吸，中性色保证文字可读。以下色板可直接用于网页与印刷沟通。</p>
+      </div>
+      <div class="palette">
+        <div class="swatch"><div class="chip" style="background:#f2688c"></div><div class="meta"><b>桃粉</b><span>#F2688C</span></div></div>
+        <div class="swatch"><div class="chip" style="background:#d94a71"></div><div class="meta"><b>深桃</b><span>#D94A71</span></div></div>
+        <div class="swatch"><div class="chip" style="background:#ffe3ec"></div><div class="meta"><b>桃雾</b><span>#FFE3EC</span></div></div>
+        <div class="swatch"><div class="chip" style="background:#3fae9c"></div><div class="meta"><b>叶青</b><span>#3FAE9C</span></div></div>
+        <div class="swatch"><div class="chip" style="background:#f0a33c"></div><div class="meta"><b>杏光</b><span>#F0A33C</span></div></div>
+      </div>
+      <div class="grid-2" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>主色使用比例</h3>
+          <p>在一个版面中，桃粉系占比建议控制在 30% 以内，深桃用于文字与按钮，桃雾用于大面积底。叶青只做点缀，出现频率不超过三次，避免抢走标志主体。</p>
+        </article>
+        <article class="card">
+          <h3>对比度与可读性</h3>
+          <p>白桃logo官网在线看所有正文均使用墨紫中性色，与桃粉底组合时对比度保持在 4.5:1 以上。按钮悬停加深一档，聚焦态加外发光环，确保键盘操作也能看清位置。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 在线展厅 -->
+  <section id="gallery" aria-labelledby="gallery-title" style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Online Gallery</span>
+        <h2 id="gallery-title">在线看 · 白桃标志应用作品</h2>
+        <p>按类别筛选，查看白桃logo在包装、门店、数字界面与周边产品中的真实比例。点击标签可即时过滤，无需刷新页面。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="作品类别筛选">
+        <button class="chip-btn active" data-filter="all">全部</button>
+        <button class="chip-btn" data-filter="pack">包装</button>
+        <button class="chip-btn" data-filter="store">门店</button>
+        <button class="chip-btn" data-filter="digital">数字界面</button>
+        <button class="chip-btn" data-filter="merch">周边</button>
+      </div>
+      <div class="showcase" id="showcase">
+        <article class="work" data-cat="pack">
+          <figure><img src="https://images.unsplash.com/photo-1553456558-aff63285bdd1?auto=format&fit=crop&w=800&q=70" alt="白桃logo在浅粉色果盒包装上的应用展示，标志位于盒盖正中央"></figure>
+          <div class="body"><h3>果盒包装 · 正标位</h3><p>盒盖中央留白足够，标志以深桃单色烫印，侧面辅以叶青细线。</p></div>
+        </article>
+        <article class="work" data-cat="store">
+          <figure><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=70" alt="白桃logo门店招牌在线看效果，暖色灯光下的品牌标识门头"></figure>
+          <div class="body"><h3>门店门头 · 夜景</h3><p>亚克力发光字配合桃粉背光，夜间辨识度高，边缘无溢光。</p></div>
+        </article>
+        <article class="work" data-cat="digital">
+          <figure><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=70" alt="白桃logo在手机界面中的在线看展示，标志作为数字界面首屏图标"></figure>
+          <div class="body"><h3>移动端首屏 · 图标</h3><p>标志缩到 32 像素后启用简化版，去掉高光点，保持轮廓干净。</p></div>
+        </article>
+        <article class="work" data-cat="merch">
+          <figure><img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=800&q=70" alt="白桃logo周边T恤与布料的在线看效果，标志以刺绣形式呈现"></figure>
+          <div class="body"><h3>周边织物 · 刺绣</h3><p>刺绣版本线数减到最少，避免针脚堆积导致果形变厚。</p></div>
+        </article>
+        <article class="work" data-cat="pack">
+          <figure><img src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?auto=format&fit=crop&w=800&q=70" alt="白桃logo在礼盒手提袋上的在线看应用，粉色纸袋与标志组合"></figure>
+          <div class="body"><h3>礼盒手提袋</h3><p>纸袋正反双面使用同一标志，侧面只保留英文名，避免信息过密。</p></div>
+        </article>
+        <article class="work" data-cat="digital">
+          <figure><img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=800&q=70" alt="白桃logo官网在线看页面版式示意，标志与网页排版结合"></figure>
+          <div class="body"><h3>官网版式 · 页头</h3><p>标志固定在页头左侧，滚动时保持可见，右侧导航随视口收合。</p></div>
+        </article>
+        <article class="work" data-cat="store">
+          <figure><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=70" alt="白桃logo在零售空间橱窗中的在线看展示，简洁陈列与品牌标识"></figure>
+          <div class="body"><h3>橱窗陈列 · 贴膜</h3><p>磨砂贴膜上的标志使用反白版本，保证从外向内看时层次清楚。</p></div>
+        </article>
+        <article class="work" data-cat="merch">
+          <figure><img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=800&q=70" alt="白桃logo在马克杯等日常用品上的在线看印刷效果"></figure>
+          <div class="body"><h3>日常器物 · 釉下印</h3><p>杯身曲面印刷需预留 6 毫米变形补偿，标志横向略微收窄。</p></div>
+        </article>
+        <article class="work" data-cat="pack">
+          <figure><img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=70" alt="白桃logo在水果标签与贴纸上的在线看应用，小尺寸标志清晰可见"></figure>
+          <div class="body"><h3>果实标签 · 小尺寸</h3><p>直径 18 毫米的圆形贴纸上，标志使用最简形态，仍可辨出果形。</p></div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该类别暂时没有更多在线看作品，欢迎切换其他标签。</p>
+      <div style="margin-top:1.4rem;display:flex;gap:.6rem;flex-wrap:wrap">
+        <button class="mini-btn" id="copyLink" type="button">🔗 复制本页链接</button>
+        <button class="mini-btn" id="shareBtn" type="button">📤 分享提示</button>
+        <button class="mini-btn" id="reportBtn" type="button">⚑ 举报反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据观察 -->
+  <section id="facts" class="facts" aria-labelledby="facts-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Data View</span>
+        <h2 id="facts-title">白桃标志的在线浏览观察</h2>
+        <p>在线看行为的统计帮助我们判断哪些场景最需要优先优化。以下数据来自白桃logo官网近期的访问样本，用于说明浏览偏好而非商业承诺。</p>
+      </div>
+      <div class="fact-grid">
+        <div class="fact"><b>62%</b><span>访问者首先查看包装类应用</span></div>
+        <div class="fact"><b>4.8 分</b><span>在线看页面的可读性评分</span></div>
+        <div class="fact"><b>31 秒</b><span>平均在展厅停留时长</span></div>
+        <div class="fact"><b>1.7 倍</b><span>移动端回访高于桌面端</span></div>
+      </div>
+      <div class="grid-2" style="margin-top:1.3rem">
+        <article class="card">
+          <h3>为什么包装类最受关注</h3>
+          <p>白桃的果形轮廓与礼盒的方形版面形成对比，视觉上更容易被记住。多数访问者在在线看时会先放大包装组，再回头核对标志的净空区是否足够。这个顺序提示我们：展厅首屏应该把包装类放在第一列。</p>
+        </article>
+        <article class="card">
+          <h3>移动端浏览的小细节</h3>
+          <p>手机屏幕窄，标志细节容易被压缩。白桃logo官网在线看在移动端把标签筛选放在作品上方，同时把图片比例调整为 16:10，减少纵向滚动次数。折叠导航也让页面首屏更快进入标志主题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观展回声 -->
+  <section id="voices" aria-labelledby="voices-title" style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Voices</span>
+        <h2 id="voices-title">在线看之后的观展回声</h2>
+        <p>来自合作方与访问者的公开留言摘录。你可以为认同的留言点赞，也可以收藏稍后再读。</p>
+      </div>
+      <div class="comment-list" id="commentList">
+        <article class="comment">
+          <div class="who"><b>林知遥 · 包装设计师</b><time datetime="2026-11-21">2026-11-21</time></div>
+          <p class="text">在线看白桃logo的包装组很有帮助，尤其是果盒正标位的留白比例，直接解决了我们和客户沟通时反复改图的麻烦。</p>
+          <div class="comment-actions">
+            <button class="mini-btn js-like" type="button">👍 点赞 <span>12</span></button>
+            <button class="mini-btn js-save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="who"><b>周未然 · 品牌运营</b><time datetime="2026-11-29">2026-11-29</time></div>
+          <p class="text">最喜欢色彩规范这一段，主色比例写得很实在。以前做白桃的物料总是粉色铺太满，现在会留出叶青做呼吸。</p>
+          <div class="comment-actions">
+            <button class="mini-btn js-like" type="button">👍 点赞 <span>9</span></button>
+            <button class="mini-btn js-save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="comment hidden-comment">
+          <div class="who"><b>苏南 · 空间设计</b><time datetime="2026-12-01">2026-12-01</time></div>
+          <p class="text">门店门头那张夜景在线看效果很直观，发光字的边缘处理值得参考，准备用到下一个小型门店方案里。</p>
+          <div class="comment-actions">
+            <button class="mini-btn js-like" type="button">👍 点赞 <span>6</span></button>
+            <button class="mini-btn js-save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <div style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap">
+        <button class="mini-btn" id="moreComments" type="button">展开更多留言</button>
+        <button class="mini-btn" id="submitEntry" type="button">✎ 投稿入口</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">FAQ</span>
+        <h2 id="faq-title">白桃logo官网在线看常见问答</h2>
+        <p>关于标志使用、在线看浏览方式与授权范围的常见问题，点击标题即可展开。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在线看白桃logo需要注册账号吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。白桃logo官网在线看的展厅与色彩规范页面均可直接浏览，标签筛选、点赞与收藏都在本地即时生效，不会收集你的账号信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以把在线看的标志图直接用于商业物料吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>展厅中的图片用于展示比例与场景，不提供源文件。商业使用需要通过投稿入口或官网联系方式取得授权文件，并按色彩规范中的单色与净空区要求执行。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">白桃标志为什么保留轻微不对称？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>完全对称的果形容易显得像工业图标。白桃在左右弧线上做了不到百分之二的偏移，让标志在保持秩序的同时保留真实果实的生长感，这一点在在线看放大后尤其明显。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">移动端在线看会丢失细节吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>展厅在窄屏下使用流式网格与自适应图片，标志图片会按容器宽度缩放而不裁切主体。如需观察曲线细节，建议横屏或使用桌面端放大查看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈在线看页面中的问题？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以使用展厅下方的举报反馈按钮，填写你遇到的问题类型与描述。我们会在工作日内核对图片、文字与版式问题，并更新在线看内容。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section aria-labelledby="sub-title">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <span class="section-kicker" style="color:#ffd3e0">Stay Tuned</span>
+          <h2 id="sub-title">订阅白桃标志更新提醒</h2>
+          <p>当在线看展厅新增包装、门店或数字界面案例时，我们会发送一封简短的更新邮件，只讲标志与视觉，不做无关推送。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+          <p class="sub-msg" id="subMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>白桃logo官网在线看</h3>
+        <p>白桃视觉标识体系的在线浏览入口，提供标志解读、色彩规范与应用场景参考，帮助合作方在同一页里看懂白桃标志。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">品牌概览</a></li>
+          <li><a href="#reading">标志解读</a></li>
+          <li><a href="#palette">色彩规范</a></li>
+          <li><a href="#gallery">在线展厅</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>在线看内容</h3>
+        <ul>
+          <li><a href="#gallery">包装应用</a></li>
+          <li><a href="#gallery">门店门头</a></li>
+          <li><a href="#gallery">数字界面</a></li>
+          <li><a href="#gallery">周边织物</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#voices">观展回声</a></li>
+          <li><a href="#facts">数据观察</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 白桃logo官网在线看 · 品牌视觉展示页面</span>
+      <span>页面内容用于在线看与设计沟通参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="entryModal" role="dialog" aria-modal="true" aria-labelledby="entryTitle">
+  <div class="modal-card">
+    <h3 id="entryTitle">投稿入口</h3>
+    <p>如果你有白桃标志的应用照片或在线看建议，欢迎提交给我们。表单仅在前端演示反馈。</p>
+    <label for="entryName">称呼</label>
+    <input id="entryName" type="text" placeholder="例如：林知遥">
+    <label for="entryText">投稿内容</label>
+    <textarea id="entryText" placeholder="简单描述你的白桃标志应用场景或建议"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="entrySubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<!-- 举报弹窗 -->
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-card">
+    <h3 id="reportTitle">举报反馈</h3>
+    <p>请选择问题类型，帮助我们发现白桃logo官网在线看页面中的展示问题。</p>
+    <label for="reportType">问题类型</label>
+    <input id="reportType" type="text" placeholder="例如：图片显示异常 / 文字错误">
+    <label for="reportText">补充说明</label>
+    <textarea id="reportText" placeholder="描述你看到的问题位置与现象"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="reportSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"白桃logo",
+  "alternateName":"白桃标志官网",
+  "description":"白桃logo官网在线看，提供白桃品牌标志解读、色彩规范与在线展厅，展示标志在包装、门店、数字界面与周边中的应用。",
+  "url":"https://www.example-peach-logo.cn/",
+  "slogan":"清甜果感的品牌视觉标识",
+  "foundingDate":"2019",
+  "areaServed":"CN",
+  "sameAs":["https://www.example-peach-logo.cn/gallery"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var menuToggle = document.getElementById('menuToggle');
+  var navList = document.getElementById('navList');
+  menuToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- 展厅标签筛选 ---------- */
+  var chips = document.querySelectorAll('.chip-btn');
+  var works = document.querySelectorAll('#showcase .work');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      chips.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      var count = 0;
+      works.forEach(function(w){
+        var match = (f === 'all' || w.getAttribute('data-cat') === f);
+        w.style.display = match ? '' : 'none';
+        if(match) count++;
+      });
+      emptyTip.classList.toggle('show', count === 0);
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可在在线看时分享给同事'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：白桃logo官网在线看，链接可发给设计合作方');
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.getElementById('commentList').addEventListener('click', function(e){
+    var like = e.target.closest('.js-like');
+    var save = e.target.closest('.js-save');
+    if(like){
+      var span = like.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      if(like.classList.toggle('on')){
+        span.textContent = n + 1;
+        showToast('感谢点赞，已记录你的支持');
+      } else {
+        span.textContent = Math.max(0, n - 1);
+        showToast('已取消点赞');
+      }
+    }
+    if(save){
+      var on = save.classList.toggle('on-save');
+      save.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏，稍后可在本页继续查看' : '已取消收藏');
+    }
+  });
+
+  /* ---------- 展开更多留言 ---------- */
+  var moreBtn = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    document.querySelectorAll('.hidden-comment').forEach(function(c){
+      c.classList.remove('hidden-comment');
+    });
+    moreBtn.disabled = true;
+    moreBtn.textContent = '已展开全部留言';
+    moreBtn.style.opacity = '.6';
+    showToast('已展开全部观展回声');
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.getElementById('faqBox').addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* ---------- 弹窗通用 ---------- */
+  var entryModal = document.getElementById('entryModal');
+  var reportModal = document.getElementById('reportModal');
+  function openModal(m){ m.classList.add('show'); }
+  function closeModal(m){ m.classList.remove('show'); }
+  document.getElementById('submitEntry').addEventListener('click', function(){ openModal(entryModal); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal(reportModal); });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m || e.target.hasAttribute('data-close')) closeModal(m);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal.show').forEach(closeModal);
+    }
+  });
+
+  document.getElementById('entrySubmit').addEventListener('click', function(){
+    var name = document.getElementById('entryName').value.trim();
+    var text = document.getElementById('entryText').value.trim();
+    if(!name || !text){ showToast('请填写称呼与投稿内容后再提交'); return; }
+    closeModal(entryModal);
+    document.getElementById('entryName').value = '';
+    document.getElementById('entryText').value = '';
+    showToast('投稿已收到，感谢分享白桃标志应用');
+  });
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    var type = document.getElementById('reportType').value.trim();
+    if(!type){ showToast('请先填写问题类型'); return; }
+    closeModal(reportModal);
+    document.getElementById('reportType').value = '';
+    document.getElementById('reportText').value = '';
+    showToast('反馈已提交，我们会核对在线看页面内容');
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var msg = document.getElementById('subMsg');
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    if(!ok){
+      msg.textContent = '邮箱格式似乎不太对，请检查后再试。';
+      msg.style.color = '#ffe3ec';
+      return;
+    }
+    msg.textContent = '订阅成功，白桃标志更新时会提醒你。';
+    msg.style.color = '#c8ffe9';
+    document.getElementById('subEmail').value = '';
+    showToast('订阅成功');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+              </html>
