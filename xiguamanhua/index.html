@@ -1,0 +1,1026 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>西瓜漫画官网_西瓜漫画官网在线阅读_西瓜漫画官网入口导航</title>
+<meta name="description" content="西瓜漫画官网提供原创漫画在线阅读、热门连载榜单、作者投稿与版权合作，覆盖国漫少年、少女与治愈等题材，支持更新提醒与书架收藏。">
+<meta name="keywords" content="西瓜漫画官网,西瓜漫画官网在线阅读,西瓜漫画官网入口导航,国漫,原创漫画,漫画连载">
+<meta name="theme-color" content="#1f7a5c">
+<link rel="canonical" href="https://www.xiguacomic.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="西瓜漫画官网_西瓜漫画官网在线阅读_西瓜漫画官网入口导航">
+<meta property="og:description" content="西瓜漫画官网：原创漫画连载、榜单推荐、投稿合作一站式平台。">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.xiguacomic.example/#website",
+      "url":"https://www.xiguacomic.example/",
+      "name":"西瓜漫画官网",
+      "description":"西瓜漫画官网提供原创漫画在线阅读、榜单推荐、作者投稿与版权合作服务。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.xiguacomic.example/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.xiguacomic.example/#org",
+      "name":"西瓜漫画官网",
+      "url":"https://www.xiguacomic.example/",
+      "logo":"https://www.xiguacomic.example/logo.png",
+      "foundingDate":"2019-05-18",
+      "areaServed":"CN",
+      "sameAs":["https://weibo.com/xiguacomic","https://www.bilibili.com/xiguacomic"]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f7a5c;
+  --brand-2:#2ea37a;
+  --brand-3:#e8f5ef;
+  --accent:#e0563f;
+  --accent-2:#f2a13b;
+  --ink:#14211c;
+  --ink-2:#3c4d46;
+  --muted:#6b7d75;
+  --line:#dbe7e1;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,33,28,.08);
+  --shadow-lg:0 18px 48px rgba(20,33,28,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:800}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:6px}
+.container{width:94%;max-width:1200px;margin:0 auto}
+
+/* ============ Header ============ */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:900;font-size:1.2rem;color:var(--ink);
+  letter-spacing:.5px;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(31,122,92,.35);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:1.15rem}
+.nav a{color:var(--ink-2);font-size:.95rem;font-weight:600;padding:.35rem 0;position:relative}
+.nav a::after{
+  content:"";position:absolute;left:0;bottom:0;height:2px;width:0;
+  background:var(--brand-2);transition:width .25s ease;
+}
+.nav a:hover{color:var(--brand);text-decoration:none}
+.nav a:hover::after{width:100%}
+.nav a.active{color:var(--brand)}
+.nav a.active::after{width:100%}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--brand-3);border:1px solid var(--line);color:var(--brand);
+  width:44px;height:44px;border-radius:12px;cursor:pointer;font-size:1.2rem;
+  align-items:center;justify-content:center;
+}
+.nav-toggle:active{transform:scale(.96)}
+
+/* ============ Hero ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 400px at 85% -10%,rgba(46,163,122,.20),transparent 60%),
+    radial-gradient(700px 380px at 5% 110%,rgba(224,86,63,.12),transparent 65%),
+    linear-gradient(180deg,#eaf7f1 0%,var(--bg) 100%);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand);
+  font-size:.82rem;font-weight:700;padding:.32rem .8rem;border-radius:999px;
+  box-shadow:0 4px 14px rgba(31,122,92,.08);
+}
+.hero-tag i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero h1{font-size:clamp(1.7rem,4.1vw,2.7rem);margin:.9rem 0 .8rem;letter-spacing:-.3px}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.28em;
+  background:rgba(242,161,59,.35);z-index:-1;border-radius:4px;
+}
+.hero-desc{color:var(--ink-2);font-size:1.02rem;max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.97rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(31,122,92,.30)}
+.btn-primary:hover{box-shadow:0 14px 30px rgba(31,122,92,.38)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);box-shadow:var(--shadow)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.9rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.83rem;color:var(--muted)}
+.hero-visual{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.hero-visual figure{
+  margin:0;border-radius:var(--radius);overflow:hidden;background:#fff;
+  box-shadow:var(--shadow);position:relative;
+  transition:transform .3s ease,box-shadow .3s ease;
+}
+.hero-visual figure:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.hero-visual figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem .9rem .8rem;
+  background:linear-gradient(180deg,transparent,rgba(20,33,28,.82));
+  color:#fff;font-size:.86rem;font-weight:600;
+}
+.hero-visual .span2{grid-column:1 / -1}
+
+/* ============ Section base ============ */
+section{padding:3.4rem 0}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:.8rem;margin-bottom:1.9rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem)}
+.kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.35rem;
+}
+.sec-head p{margin:.4rem 0 0;color:var(--muted);font-size:.95rem;max-width:44rem}
+.sec-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ============ Filter bar ============ */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1.05rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,122,92,.28)}
+.search-wrap{display:flex;gap:.5rem;flex:1;min-width:220px;max-width:380px}
+.search-wrap input{
+  flex:1;padding:.55rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;background:#fff;color:var(--ink);font-family:inherit;
+}
+.search-wrap input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(46,163,122,.16)}
+.search-wrap button{
+  border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:10px;
+  padding:0 1rem;cursor:pointer;font-weight:700;font-size:.9rem;font-family:inherit;
+}
+.result-note{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+
+/* ============ Comic grid ============ */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:rgba(46,163,122,.5)}
+.card-media{position:relative;background:#eef6f2;aspect-ratio:4/3;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(20,33,28,.78);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;
+}
+.badge-hot{background:var(--accent)}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.06rem}
+.card-meta{font-size:.82rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.55rem;align-items:center}
+.card-text{font-size:.9rem;color:var(--ink-2);margin:0}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.4rem}
+.tag{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand-3);padding:.18rem .55rem;border-radius:6px}
+.icon-btn{
+  background:#fff;border:1px solid var(--line);border-radius:10px;cursor:pointer;
+  font-size:.8rem;color:var(--ink-2);font-weight:700;padding:.4rem .65rem;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .2s ease;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn[aria-pressed="true"]{background:var(--brand-3);border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fdeee9;border-color:#f0b2a4;color:var(--accent)}
+.icon-btn:active{transform:scale(.95)}
+.card-foot .spacer{margin-left:auto}
+
+/* ============ Rank list ============ */
+.rank-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.rank-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;
+  display:flex;gap:.9rem;align-items:center;transition:transform .25s ease,box-shadow .25s ease;
+}
+.rank-item:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.rank-no{
+  width:36px;height:36px;flex:0 0 36px;border-radius:10px;display:grid;place-items:center;
+  font-weight:900;font-size:.95rem;background:var(--brand-3);color:var(--brand);
+}
+.rank-item:nth-child(1) .rank-no{background:#fdeeb9;color:#a2700f}
+.rank-item:nth-child(2) .rank-no{background:#e8e8ee;color:#4d4f6b}
+.rank-item:nth-child(3) .rank-no{background:#f7dfd2;color:#9c5a2a}
+.rank-info h3{font-size:.98rem;margin-bottom:.15rem}
+.rank-info p{margin:0;font-size:.83rem;color:var(--muted)}
+.progress{height:6px;border-radius:999px;background:var(--brand-3);margin-top:.45rem;overflow:hidden}
+.progress i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--brand),var(--brand-2))}
+
+/* ============ Feature cards ============ */
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:all .28s ease}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:rgba(46,163,122,.45)}
+.feature .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-3);color:var(--brand);font-size:1.3rem;margin-bottom:.8rem;
+}
+.feature h3{font-size:1.08rem;margin-bottom:.45rem}
+.feature p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* ============ Timeline ============ */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px dashed var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem .4rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-2.07rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px #fff,0 0 0 6px var(--brand-3);
+}
+.timeline time{font-size:.8rem;font-weight:800;color:var(--accent)}
+.timeline h3{font-size:1rem;margin:.2rem 0 .3rem}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ============ FAQ ============ */
+.faq{display:grid;gap:.7rem}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;list-style:none;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.25rem;color:var(--brand);transition:transform .25s ease}
+details[open] summary::after{transform:rotate(45deg)}
+.faq-body{padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2)}
+
+/* ============ About / stats ============ */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.about-text p{color:var(--ink-2);font-size:.97rem}
+.about-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.kpi-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.2rem}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem}
+.kpi b{display:block;color:var(--brand);font-size:1.3rem}
+.kpi span{font-size:.82rem;color:var(--muted)}
+
+/* ============ CTA band ============ */
+.cta{
+  background:linear-gradient(135deg,#145c46,#1f7a5c 55%,#2ea37a);
+  color:#fff;border-radius:22px;padding:2.4rem 2rem;text-align:center;
+  box-shadow:0 20px 50px rgba(20,92,70,.35);
+}
+.cta h2{font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta p{color:rgba(255,255,255,.86);max-width:44rem;margin:.8rem auto 1.5rem}
+.cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4);box-shadow:none}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.24)}
+.cta .btn-primary{background:#fff;color:var(--brand);box-shadow:0 10px 24px rgba(0,0,0,.2)}
+
+/* ============ Footer ============ */
+footer{background:#12241e;color:#cfdfd8;padding:2.8rem 0 1.4rem;margin-top:3rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+footer p,footer li{font-size:.88rem;color:#a9c0b7;line-height:1.9}
+footer a{color:#a9c0b7}
+footer a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8ea79d;
+}
+
+/* ============ Floating UI ============ */
+#toTop{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:70;
+  width:46px;height:46px;border-radius:14px;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 26px rgba(31,122,92,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12241e;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;z-index:90;opacity:0;pointer-events:none;transition:all .28s ease;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ============ Responsive ============ */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(3,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .about-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:flex-start;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem 4%;
+    box-shadow:0 14px 30px rgba(20,33,28,.10);
+  }
+  .nav.open{display:flex}
+  .nav a{width:100%;padding:.75rem .2rem;border-bottom:1px solid var(--line)}
+  .nav a:last-child{border-bottom:none}
+  .nav a::after{display:none}
+  .nav-toggle{display:inline-flex}
+}
+@media (max-width:768px){
+  .grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}
+  .rank-list{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0 2rem}
+  .hero-visual{grid-template-columns:1fr 1fr}
+  section{padding:2.6rem 0}
+  .kpi-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .grid-2,.grid-3,.grid-4{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .btn{width:100%}
+  .hero-actions{flex-direction:column}
+  .foot-grid{grid-template-columns:1fr}
+  .cta{padding:1.8rem 1.1rem;border-radius:16px}
+  .search-wrap{max-width:100%;width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="西瓜漫画官网 首页">
+      <span class="logo-mark" aria-hidden="true">西</span>
+      <span>西瓜漫画官网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#banner" class="active">首页</a>
+      <a href="#works">热门连载</a>
+      <a href="#rank">榜单</a>
+      <a href="#features">平台特色</a>
+      <a href="#news">漫画资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">投稿合作</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="banner">
+  <div class="container hero-grid">
+    <div>
+      <span class="hero-tag"><i aria-hidden="true"></i> 2026 冬季连载季 · 每周三、周五更新</span>
+      <h1>西瓜漫画官网：<em>原创国漫</em>在线阅读与连载榜单</h1>
+      <p class="hero-desc">
+        西瓜漫画官网是面向漫画爱好者与原创作者的在线阅读平台，汇聚少年热血、少女日常、都市悬疑、乡村治愈等题材。
+        从西瓜漫画官网入口进入，可查看最新连载目录、榜单推荐与读者短评，也能直接下载作品合作资料，
+        让每一次阅读与投稿都有清晰的路径。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">进入作品目录</a>
+        <a class="btn btn-ghost" href="#join">作者投稿通道</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>12,800+</b><span>在库原创作品</span></div>
+        <div class="stat"><b>3,200+</b><span>签约作者</span></div>
+        <div class="stat"><b>48 万</b><span>日均阅读人次</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <figure>
+        <img src="https://picsum.photos/seed/xigua-c1/600/750" alt="西瓜漫画官网少年题材连载封面：少年在暮色天台练习挥刀的插画" loading="lazy" width="600" height="750">
+        <figcaption>《暮色斩月章》连载中</figcaption>
+      </figure>
+      <figure>
+        <img src="https://picsum.photos/seed/xigua-c2/600/750" alt="西瓜漫画官网少女日常漫画封面：两位女生在便利店分享西瓜冰饮的场景" loading="lazy" width="600" height="750">
+        <figcaption>《西瓜味夏天》已完结</figcaption>
+      </figure>
+      <figure class="span2">
+        <img src="https://picsum.photos/seed/xigua-c3/1200/520" alt="西瓜漫画官网专题推荐横幅：江南水乡午后的田野与骑自行车的人物" loading="lazy" width="1200" height="520">
+        <figcaption>月度专题 · 慢生活题材精选上线</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WORKS ============ -->
+<section id="works">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Comics Library</span>
+        <h2>西瓜漫画官网热门连载与精选作品</h2>
+        <p>以下作品均为西瓜漫画官网在架连载，按题材与更新状态可快速筛选；点击卡片右下角可为作品点赞，或加入书架收藏。</p>
+      </div>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="题材筛选">
+      <button class="chip" data-tag="all" aria-pressed="true">全部作品</button>
+      <button class="chip" data-tag="少年热血" aria-pressed="false">少年热血</button>
+      <button class="chip" data-tag="少女日常" aria-pressed="false">少女日常</button>
+      <button class="chip" data-tag="都市悬疑" aria-pressed="false">都市悬疑</button>
+      <button class="chip" data-tag="乡野治愈" aria-pressed="false">乡野治愈</button>
+      <div class="search-wrap">
+        <label for="workSearch" class="sr-only" style="position:absolute;left:-9999px">搜索作品标题</label>
+        <input type="search" id="workSearch" placeholder="搜索作品标题、作者或题材" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+    <p class="result-note" id="resultNote">当前展示 8 部作品。</p>
+
+    <div class="grid grid-4" id="comicGrid">
+
+      <article class="card" data-tag="少年热血" data-title="暮色斩月章 江隼">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/xigua-w1/600/450" alt="西瓜漫画官网《暮色斩月章》封面：少年在天台手握长刀" loading="lazy" width="600" height="450">
+          <span class="badge badge-hot">日榜第一</span>
+        </div>
+        <div class="card-body">
+          <h3>暮色斩月章</h3>
+          <div class="card-meta"><span class="tag">少年热血</span><span>作者：江隼</span><span>连载中</span></div>
+          <p class="card-text">以旧城守夜人为线索的少年成长故事，第 34 话起进入主线高潮，武斗分镜与城市夜景形成强烈的对比。</p>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-count="1287" aria-pressed="false">♥ <span>1287</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="spacer"></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="少女日常" data-title="西瓜味夏天 林知夏">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/xigua-w2/600/450" alt="西瓜漫画官网《西瓜味夏天》封面：女生在便利店里挑选西瓜冰饮" loading="lazy" width="600" height="450">
+          <span class="badge">已完结</span>
+        </div>
+        <div class="card-body">
+          <h3>西瓜味夏天</h3>
+          <div class="card-meta"><span class="tag">少女日常</span><span>作者：林知夏</span><span>全 62 话</span></div>
+          <p class="card-text">两位高中女生在长夏里交换秘密与便利店的关东煮，细腻的情绪分镜让日常题材获得了很高的重复阅读率。</p>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-count="964" aria-pressed="false">♥ <span>964</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="spacer"></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="都市悬疑" data-title="第七号剪辑 陈默">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/xigua-w3/600/450" alt="西瓜漫画官网《第七号剪辑》封面：雨夜街头的人影与胶片剪影" loading="lazy" width="600" height="450">
+          <span class="badge badge-hot">飙升中</span>
+        </div>
+        <div class="card-body">
+          <h3>第七号剪辑</h3>
+          <div class="card-meta"><span class="tag">都市悬疑</span><span>作者：陈默</span><span>连载中</span></div>
+          <p class="card-text">一份被反复剪辑的监控录像牵出旧案，画面留白的悬念设计使读者自发整理时间线笔记。</p>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-count="1532" aria-pressed="false">♥ <span>1532</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="spacer"></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="乡野治愈" data-title="稻田边的播客 苏禾">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/xigua-w4/600/450" alt="西瓜漫画官网《稻田边的播客》封面：稻田边的青年与录音设备" loading="lazy" width="600" height="450">
+          <span class="badge">编辑推荐</span>
+        </div>
+        <div class="card-body">
+          <h3>稻田边的播客</h3>
+          <div class="card-meta"><span class="tag">乡野治愈</span><span>作者：苏禾</span><span>连载中</span></div>
+          <p class="card-text">返乡青年用录音机收集村庄的声音，把节气、农事与方言做成可听的漫画章节，是西瓜漫画官网慢节奏条目的代表。</p>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-count="702" aria-pressed="false">♥ <span>702</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="spacer"></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="少年热血" data-title="铁轨尽头 何冲">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/xigua-w5/600/450" alt="西瓜漫画官网《铁轨尽头》封面：黄昏铁轨旁奔跑的少年" loading="lazy" width="600" height="450">
+          <span class="badge">连载中</span>
+        </div>
+        <div class="card-body">
+          <h3>铁轨尽头</h3>
+          <div class="card-meta"><span class="tag">少年热血</span><span>作者：何冲</span><span>连载中</span></div>
+          <p class="card-text">一支业余田径队的长跑故事，训练细节与赛场心理描写扎实，被读者称为最耐看的体育类漫画之一。</p>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-count="845" aria-pressed="false">♥ <span>845</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="spacer"></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="少女日常" data-title="转学生的一百件小事 白栀">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/xigua-w6/600/450" alt="西瓜漫画官网《转学生的一百件小事》封面：教室窗边的转学生" loading="lazy" width="600" height="450">
+          <span class="badge">新作首发</span>
+        </div>
+        <div class="card-body">
+          <h3>转学生的一百件小事</h3>
+          <div class="card-meta"><span class="tag">少女日常</span><span>作者：白栀</span><span>连载中</span></div>
+          <p class="card-text">以一百个校园小事为结构的短章日常，节奏轻快，适合在碎片时间里阅读的治愈系作品。</p>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-count="611" aria-pressed="false">♥ <span>611</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="spacer"></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="都市悬疑" data-title="凌晨三点的便利店 吴声">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/xigua-w7/600/450" alt="西瓜漫画官网《凌晨三点的便利店》封面：深夜便利店里的收银台灯" loading="lazy" width="600" height="450">
+          <span class="badge badge-hot">口碑佳作</span>
+        </div>
+        <div class="card-body">
+          <h3>凌晨三点的便利店</h3>
+          <div class="card-meta"><span class="tag">都市悬疑</span><span>作者：吴声</span><span>连载中</span></div>
+          <p class="card-text">每一话是一位深夜顾客的秘密，收银员视角串起整座城市的暗线，被视为西瓜漫画官网单元剧结构的范例。</p>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-count="1198" aria-pressed="false">♥ <span>1198</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="spacer"></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="乡野治愈" data-title="西瓜田里的植物笔记 缪雨">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/xigua-w8/600/450" alt="西瓜漫画官网《西瓜田里的植物笔记》封面：藤蔓与西瓜的手绘笔记页" loading="lazy" width="600" height="450">
+          <span class="badge">科普向</span>
+        </div>
+        <div class="card-body">
+          <h3>西瓜田里的植物笔记</h3>
+          <div class="card-meta"><span class="tag">乡野治愈</span><span>作者：缪雨</span><span>连载中</span></div>
+          <p class="card-text">把藤蔓生长、授粉与结果画成可读的手绘图鉴，读者边看剧情边认识农事，页面下方附有可下载的种植清单。</p>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-count="536" aria-pressed="false">♥ <span>536</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="spacer"></span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p class="result-note" id="emptyNote" style="display:none">暂无匹配的作品，请调整关键词或切换题材后重试。</p>
+  </div>
+</section>
+
+<!-- ============ RANK ============ -->
+<section class="sec-alt" id="rank">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Weekly Chart</span>
+        <h2>西瓜漫画官网本周读者热度榜</h2>
+        <p>榜单依据西瓜漫画官网站内阅读完成率、追更留存与互动数据综合排序，每周三更新一次。</p>
+      </div>
+    </div>
+    <div class="rank-list">
+      <div class="rank-item">
+        <span class="rank-no">01</span>
+        <div class="rank-info">
+          <h3>暮色斩月章</h3>
+          <p>少年热血 · 追更留存 82%</p>
+          <div class="progress"><i style="width:92%"></i></div>
+        </div>
+      </div>
+      <div class="rank-item">
+        <span class="rank-no">02</span>
+        <div class="rank-info">
+          <h3>第七号剪辑</h3>
+          <p>都市悬疑 · 章节重读率高</p>
+          <div class="progress"><i style="width:86%"></i></div>
+        </div>
+      </div>
+      <div class="rank-item">
+        <span class="rank-no">03</span>
+        <div class="rank-info">
+          <h3>凌晨三点的便利店</h3>
+          <p>都市悬疑 · 单元剧口碑领先</p>
+          <div class="progress"><i style="width:80%"></i></div>
+        </div>
+      </div>
+      <div class="rank-item">
+        <span class="rank-no">04</span>
+        <div class="rank-info">
+          <h3>西瓜味夏天</h3>
+          <p>少女日常 · 完结后仍有稳定回看</p>
+          <div class="progress"><i style="width:74%"></i></div>
+        </div>
+      </div>
+      <div class="rank-item">
+        <span class="rank-no">05</span>
+        <div class="rank-info">
+          <h3>铁轨尽头</h3>
+          <p>少年热血 · 体育题材长线追更</p>
+          <div class="progress"><i style="width:68%"></i></div>
+        </div>
+      </div>
+      <div class="rank-item">
+        <span class="rank-no">06</span>
+        <div class="rank-info">
+          <h3>稻田边的播客</h3>
+          <p>乡野治愈 · 慢节奏高满意作品</p>
+          <div class="progress"><i style="width:62%"></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section id="features">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Platform</span>
+        <h2>西瓜漫画官网的四项看家本领</h2>
+        <p>阅读体验、更新提醒、创作者支持与社区治理，构成西瓜漫画官网最常被读者提及的四个环节。</p>
+      </div>
+    </div>
+    <div class="grid grid-4">
+      <article class="feature">
+        <div class="ico" aria-hidden="true">◎</div>
+        <h3>整页阅读与分镜放大</h3>
+        <p>支持横向、纵向与整页三种阅读模式，双击可放大小格对白，跨设备阅读进度自动同步，换手机也不会丢掉上次停下的那一话。</p>
+      </article>
+      <article class="feature">
+        <div class="ico" aria-hidden="true">⏰</div>
+        <h3>更新提醒与追更订阅</h3>
+        <p>在西瓜漫画官网加入书架后，作品更新会在阅读页顶部与提醒中心提示；也可按作者订阅，第一时间收到新作上架消息。</p>
+      </article>
+      <article class="feature">
+        <div class="ico" aria-hidden="true">✎</div>
+        <h3>作者投稿与稿费结算</h3>
+        <p>提供分镜脚本模板、连载节奏建议与月度稿费结算说明，新人可以从短篇单章投起，通过编辑评估后进入连载池。</p>
+      </article>
+      <article class="feature">
+        <div class="ico" aria-hidden="true">⛨</div>
+        <h3>评论治理与内容审核</h3>
+        <p>评论先审后发，违规内容可在页内直接举报；同一部作品的重复刷分会被识别并剔除，保证热度榜的真实参考价值。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEWS / TIMELINE ============ -->
+<section class="sec-alt" id="news">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Newsroom</span>
+        <h2>西瓜漫画官网近期动态与连载资讯</h2>
+        <p>连载调整、专题上线、作者访谈与社区活动的公开记录，读者可据此安排自己的追更节奏。</p>
+      </div>
+    </div>
+    <div class="about-grid">
+      <div>
+        <ul class="timeline">
+          <li>
+            <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+            <h3>冬季连载季正式开启</h3>
+            <p>《暮色斩月章》第 34 话进入主线高潮，配合新角色登场，作品详情页新增角色关系图；本期同时上线三部新作首发。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-22">2026 年 11 月 22 日</time>
+            <h3>慢生活专题推荐上线</h3>
+            <p>西瓜漫画官网精选《稻田边的播客》《西瓜田里的植物笔记》等六部慢节奏作品，专题页提供按节气筛选的阅读顺序。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-10">2026 年 11 月 10 日</time>
+            <h3>作者访谈：体育题材如何写出真实感</h3>
+            <p>《铁轨尽头》作者何冲谈到采风方式与训练细节的考据过程，并分享了如何在漫画中表现长跑时的呼吸节奏。</p>
+          </li>
+          <li>
+            <time datetime="2026-10-28">2026 年 10 月 28 日</time>
+            <h3>评论治理升级与举报反馈说明</h3>
+            <p>站内举报入口统一收拢到阅读页底部，处理结果会通过站内信反馈；被举报确认的恶意刷分将被清除热度记录。</p>
+          </li>
+          <li>
+            <time datetime="2026-10-12">2026 年 10 月 12 日</time>
+            <h3>新人短篇征集开放投稿</h3>
+            <p>面向未签约创作者开放 12—24 页短篇投稿，评审通过的作品将进入西瓜漫画官网新人推荐位并获得编辑指导。</p>
+          </li>
+        </ul>
+      </div>
+      <div class="about-media">
+        <img src="https://picsum.photos/seed/xigua-news/900/700" alt="西瓜漫画官网编辑部工作场景插画：画师在数位屏前绘制分镜" loading="lazy" width="900" height="700">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT / READER GUIDE ============ -->
+<section id="about">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Reader Guide</span>
+        <h2>如何顺畅使用西瓜漫画官网</h2>
+        <p>从入口到书架，从评论到举报，三步就能把西瓜漫画官网用成自己顺手的阅读工具。</p>
+      </div>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          第一次访问西瓜漫画官网的读者，通常会在首页看到三块内容：顶部连载与专题推荐、中部按题材筛选的作品目录、以及每周更新的读者热度榜。
+          如果你只打算追一两部作品，直接点击作品卡片进入详情页，把作品加入书架即可；此后从导航栏「热门连载」回到目录，页面会记住你的筛选状态。
+        </p>
+        <p>
+          偏爱单元剧的读者可以优先看都市悬疑条目，这类作品每话结构相对独立，适合通勤或午休时段阅读；
+          喜欢连续成长线则推荐少年热血与少女日常，更新周期稳定，主线推进节奏清晰。
+          对于慢节奏题材，西瓜漫画官网在专题页提供了节气与农事节点的阅读顺序，跟着顺序看更能体会作者的叙事安排。
+        </p>
+        <p>
+          创作者一侧，西瓜漫画官网把投稿流程公开成四步：填写作品基本信息、上传前三话样稿、编辑评估并给出修改意见、确认连载排期。
+          稿费按月结算，具体结算周期与分成方式在投稿通道页面有明确说明；同时站内提供分镜脚本模板与常见退稿原因说明，帮助新人减少试错。
+        </p>
+        <div class="kpi-grid">
+          <div class="kpi"><b>98.6%</b><span>页面可用性抽检通过率</span></div>
+          <div class="kpi"><b>24 小时</b><span>举报处理平均响应时长</span></div>
+          <div class="kpi"><b>每周 2 次</b><span>主流连载固定更新</span></div>
+          <div class="kpi"><b>3 种</b><span>可选阅读模式</span></div>
+        </div>
+      </div>
+      <div class="about-media">
+        <img src="https://picsum.photos/seed/xigua-read/900/760" alt="读者在平板设备上使用西瓜漫画官网阅读漫画的场景" loading="lazy" width="900" height="760">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec-alt" id="faq">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">FAQ</span>
+        <h2>西瓜漫画官网常见问题</h2>
+        <p>关于入口访问、更新提醒、投稿审核与版权合作的集中解答，点击问题即可展开。</p>
+      </div>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>西瓜漫画官网的正确入口在哪里？</summary>
+        <div class="faq-body">西瓜漫画官网的唯一官方入口为本页导航所示地址，页面底部也列出了官方社交账号。请以官方入口为准，避免进入仿冒页面造成账号信息泄露；如在第三方渠道看到所谓「西瓜漫画官网入口导航」链接，建议核对其域名是否与官方一致。</div>
+      </details>
+      <details>
+        <summary>如何在西瓜漫画官网开启更新提醒？</summary>
+        <div class="faq-body">在作品详情页点击「收藏」即可加入书架，书架作品更新时会在阅读页顶部显示新话提示；如需按作者订阅，可在作者主页选择订阅，新作上架时会通过提醒中心推送。</div>
+      </details>
+      <details>
+        <summary>阅读模式可以自定义吗？</summary>
+        <div class="faq-body">可以。西瓜漫画官网提供纵向滚动、横向翻页与整页浏览三种模式，阅读时可双击画面放大对白，也可在设置面板调整图片宽度与留白；不同设备的阅读进度会自动同步。</div>
+      </details>
+      <details>
+        <summary>新人作者投稿需要准备什么材料？</summary>
+        <div class="faq-body">需要准备作品名称、题材标签、一句话梗概、主角设定，以及前三话样稿（含分镜线稿即可）。投递入口在页面底部「投稿合作」区域，编辑会在评估后给出修改意见或直接安排连载排期。</div>
+      </details>
+      <details>
+        <summary>稿费如何结算，是否有结算说明？</summary>
+        <div class="faq-body">签约连载按月结算，短篇征集按录用结果一次性结算。具体结算周期、分成比例与发票流程在投稿通道页面有完整说明，创作者可在签署前查阅，避免后续分歧。</div>
+      </details>
+      <details>
+        <summary>发现违规评论或盗版内容怎么办？</summary>
+        <div class="faq-body">阅读页底部提供举报入口，选择对应类型并填写简要说明即可提交；西瓜漫画官网对举报一般在 24 小时内响应，处理结果会通过站内信反馈，确认恶意刷分的记录将被清除。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOIN ============ -->
+<section id="join">
+  <div class="container">
+    <div class="cta">
+      <h2>把你的故事投递到西瓜漫画官网</h2>
+      <p>无论是 12 页的校园短篇，还是计划连载百话的长线作品，都可以先在西瓜漫画官网完成一次试投。我们会给出可执行的修改建议，并说明后续排期与结算方式。</p>
+      <button class="btn btn-primary" id="joinBtn" type="button">打开投稿入口</button>
+      <a class="btn btn-ghost" href="#works">先看看在架作品</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>西瓜漫画官网</h3>
+        <p>西瓜漫画官网是原创漫画在线阅读与连载推荐平台，涵盖少年热血、少女日常、都市悬疑与乡野治愈等题材，持续为读者提供稳定的更新与真实的榜单数据。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#works">热门连载</a></li>
+          <li><a href="#rank">读者热度榜</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#news">漫画资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>创作者服务</h3>
+        <ul>
+          <li><a href="#join">新人投稿通道</a></li>
+          <li><a href="#join">分镜脚本模板</a></li>
+          <li><a href="#join">稿费结算说明</a></li>
+          <li><a href="#about">版权合作咨询</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>投稿邮箱：comic@xiguacomic.example</li>
+          <li>版权合作：rights@xiguacomic.example</li>
+          <li>举报反馈：report@xiguacomic.example</li>
+          <li>办公时间：工作日 09:30—18:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 西瓜漫画官网 版权所有</span>
+      <span>页面更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- 导航当前项高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function setActive(){
+    var pos = window.scrollY + 130;
+    var idx = 0;
+    sections.forEach(function(sec, i){ if(sec.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 作品筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#comicGrid .card'));
+  var searchInput = document.getElementById('workSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentTag = 'all';
+  var currentKeyword = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOK = (currentTag === 'all') || (card.dataset.tag === currentTag);
+      var text = (card.dataset.title + ' ' + card.dataset.tag).toLowerCase();
+      var keyOK = !currentKeyword || text.indexOf(currentKeyword.toLowerCase()) !== -1;
+      var ok = tagOK && keyOK;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultNote.textContent = '当前展示 ' + shown + ' 部作品。';
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    currentKeyword = searchInput.value.trim();
+    applyFilter();
+    if(currentKeyword){
+      showToast('已按「' + currentKeyword + '」筛选作品');
+    } else {
+      showToast('已显示全部作品');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+  searchInput.addEventListener('input', function(){ if(searchInput.value.trim() === ''){ currentKeyword=''; applyFilter(); } });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var num = parseInt(btn.dataset.count, 10);
+      var on = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      num = on ? num + 1 : num - 1;
+      btn.dataset.count = num;
+      span.textContent = num;
+      showToast(on ? '已为这部作品点赞' : '已取消点赞');
+    });
+  });
+
+  /* ---------- 收藏状态切换 ---------- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已从书架移除' : '已加入书架，更新时会提醒你');
+    });
+  });
+
+  /* ---------- 投稿入口弹窗 ---------- */
+  var joinBtn = document.getElementById('joinBtn');
+  joinBtn.addEventListener('click', function(){
+    showToast('投稿入口已就绪：请将作品信息发送至 comic@xiguacomic.example');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
